@@ -1,0 +1,57 @@
+# Flutter / Dart / Pub generated & cached files
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Flutter framework & plugin generated files (ephemeral)
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/app.flutter-*
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android machine-specific & secret files
+android/.gradle/
+android/local.properties          # ← SDK/NDK paths → different on every PC!
+android/key.properties            # ← signing keys → never commit!
+android/*.keystore
+android/*.jks
+
+# Generated code (build_runner, json_serializable, freezed, etc.)
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.inject.summary
+*.inject.dart
+
+# Test coverage & temp files
+coverage/
+test/.test_coverage.*
+
+# Firebase / Google services secrets (common pain point)
+google-services.json              # ← contains Firebase project IDs & keys
+GoogleService-Info.plist
+firebase.json                     # if it has sensitive config
+*.key
+*.p12
+*.pem
+
+# IDE / editor local settings (add only what you actually use)
+.vscode/                          # VS Code workspace settings, tasks, etc.
+.idea/                            # Android Studio / IntelliJ caches & run configs
+*.iml
+*.ipr
+*.iws
+
+# macOS / Windows / Linux OS junk
+.DS_Store
+.Apple*
+Thumbs.db
+ehthumbs.db
+
+# Logs & miscellaneous temp files
+*.log
+*.tmp
+*.bak
